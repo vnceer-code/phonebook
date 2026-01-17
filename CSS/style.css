@@ -1,0 +1,58 @@
+.inputsDiaplay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+input {
+    width: 30%;
+    height: 40px;
+}
+
+
+.addContactBtn {
+    width: 15%;
+    height: 35px;
+    border: none;
+    background: #048f5c;
+    color: white;
+    border-radius: 4px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.container {
+    border: 1px solid #eeeeee;
+    background: #f5f5f5;
+    border-radius: 3px;
+    margin: 70px;
+    padding: 30px;
+}
+
+.userListDisplay {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    gap: 5px;
+}
+
+.nameDisplay {
+    width: 100%;
+}
+
+.displayBlock {
+    margin: 70px;
+    background: white;
+    border-radius: 5px;
+    padding: 50px;
+}
+
+.noResult {
+    text-align: center;
+    margin-top: 40px;
+}
